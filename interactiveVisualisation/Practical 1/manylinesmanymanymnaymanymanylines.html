@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<head>
+    <title>Wish lines 'pon me</title>
+</head>
+<body>
+    <script type="application/javascript">
+        const promptMessage = "Pls enter coord";
+
+        const lines = +(prompt(`how many lines would u like to line upon me smile:`));
+
+        for (let i = 1; i <= lines; i++) {
+            let x1 = +(prompt(promptMessage));
+            let y1 = +(prompt(promptMessage));
+            let x2 = +(prompt(promptMessage));
+            let y2 = +(prompt(promptMessage));
+            let len = Math.sqrt((x1 - x2) ** 2 + (y1 - y2) ** 2);
+            document.write(`line ${i} has length ${len}<br>`)
+        }
+    </script>
+    <nav>
+        <a href="file:///C:\Users\f5516722\OneDrive - Teesside University\Data Science\MachineLearning\interactiveVisualisation\Practical 1\website.html">Go back</a>
+    </nav>
+</body>
