@@ -14,8 +14,14 @@
             let x2 = +(prompt(promptMessage));
             let y2 = +(prompt(promptMessage));
             let len = Math.sqrt((x1 - x2) ** 2 + (y1 - y2) ** 2);
-            document.write(`line ${i} has length ${len}<br>`)
-        }
+            document.write(`line ${i} has length ${len}<br>`);
+        };
+        // this is like 4 after the page loads, the onload bit is what does that lol lmao
+        window.onload = function() {
+            const newDele = document.createElement(`div`);
+            newDele.innerText = `Solve my important text`;
+            document.body.appendChild(newDele);
+        };
     </script>
     <nav>
         <a href="file:///C:\Users\f5516722\OneDrive - Teesside University\Data Science\MachineLearning\interactiveVisualisation\Practical 1\website.html">Go back</a>
