@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<head>
+  <title>Drawing SVG Shapes with D3</title>
+  <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+</head>
+<body>
+    <script>
+        const w = 400;
+        const h = 400;
+        const pad = 2;
+        const svg = d3.select('body').append('svg').attr('width', w).attr('height', h)
+                        .style('border', 'solid aqua');
+
+        const sqw = w/4;
+        const sqh = h/4;
+        const rad1 = w/10;
+        
+        const trsx = (w-sqw)/2;
+        const trsy = (h-sqh)/2;
+        const g = svg.append("g").attr("transform", `translate(${trsx},${trsy}) scale(0.5) rotate(45) skewX(50)`);
+        const rsq = g.append('rect').attr('x', 0).attr('y', 0).attr('width', sqw).attr('height', sqh)
+                        .style('fill', 'red');
+        const blc = g.append('circle').attr('cx', sqw+rad1).attr('cy', sqh).attr('r', rad1)
+                        .style('fill', 'black');
+    </script>
+</body>
+</html>

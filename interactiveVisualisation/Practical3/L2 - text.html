@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<head>
+  <title>Drawing SVG Shapes with D3</title>
+  <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+</head>
+<body>
+  <h3>SVG Bar</h3>
+  <svg>
+    <text x="100" y="75"  fill="blue">Hello</text>
+  </svg>
+  <h3>D3 Bar</h3>
+  <script>
+    d3.select("body")
+    .append("svg")
+      .append("text")
+        .attr("x",100)
+        .attr("y",75)
+        .style("fill", "blue")
+        .text('Hello');
+  </script>
+</body>
+</html>

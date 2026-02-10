@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<head>
+  <title>Drawing SVG Shapes with D3</title>
+  <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+</head>
+<body>
+  <h3>SVG Circle</h3>
+  <svg>
+    <circle cx="100" cy="100" r="50" fill="green"/>
+  </svg>
+  <h3>D3 Circle</h3>
+  <script>
+    d3.select("body")
+    .append("svg")
+      .append("circle")
+        .attr("cx",100)
+        .attr("cy",100)
+        .attr("r",50)
+        .style("fill", "green");
+  </script>
+  
+</body>
+</html>

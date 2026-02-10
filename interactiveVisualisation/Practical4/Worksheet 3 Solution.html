@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+  <title>Drawing SVG Shapes with D3</title>
+  <script src="https://d3js.org/d3.v7.min.js" charset="utf-8"></script>
+</head>
+<body>
+  
+  
+<script>
+const svg = d3
+  .select("body")
+  .append("svg")
+  .attr("width", 400)
+  .attr("height", 400)
+  .style("border", "solid blue");
+
+ 
+
+g = svg.append("g").attr("transform", "translate(150,150) scale(0.5) rotate(45) skewX(50)")
+  
+g.append("rect")
+  .attr("height",100)
+  .attr("width", 100)
+  .style("fill", "red");
+
+  g.append("circle")
+    .attr("cx", 125)
+    .attr("cy", 100)
+    .attr("r", 25)
+    .style("fill", "black");
+
+</script><svg width="400" height="400" style="border: solid blue;"><g transform="translate(150,150) scale(0.5) rotate(45) skewX(50)"><rect height="100" width="100" style="fill: red;"></rect><circle cx="125" cy="100" r="25" style="fill: black;"></circle></g></svg>
+
+
+
+</body>
+</html>

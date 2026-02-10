@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<head>
+  <title>Drawing SVG Shapes with D3</title>
+  <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+</head>
+<body>
+  <svg width="500" height="500" viewBox="0 0 250 250" id="meine">
+    <circle id="serket" cx="250" cy="150" r="40" fill="green"/>
+    <rect width="50" height="200" x="0" y="100" fill="yellow"/>
+    <text x="150" y="50">Worksheet 2 - Getting Started</text>
+    <line id="john" x1="25" y1="200" x2="250" y2="150" stroke="blue"/>
+  </svg>    
+
+  <script type="application/javascript">
+    
+    const vriska = document.getElementById("serket");
+    const egbert = document.getElementById('john');
+
+    function moveVris() {
+      vriska.setAttribute('cy', vriska.getAttribute('cy')-10);
+      egbert.setAttribute('y2', egbert.getAttribute('y2')-10);
+    }
+
+    vriska.addEventListener('click', moveVris);
+
+  </script>
+</body>
+</html>
