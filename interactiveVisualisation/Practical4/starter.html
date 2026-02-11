@@ -22,6 +22,32 @@
                         .style('fill', 'red');
         const blc = g.append('circle').attr('cx', sqw+rad1).attr('cy', sqh).attr('r', rad1)
                         .style('fill', 'black');
+
+        // ok so like this i ssection 3
+        const arr = [[24,200],[37,220],[32,300],[12,50],[50,100],[77,240]];
+        arr.sort().reverse();
+        const wsp2 = d3.select('body').append(`svg`).attr(`width`, 400).attr(`height`, 400)
+                        .style(`border`, `solid green`);
+        const circles = wsp2.selectAll(`circle`).data(arr).enter().append(`circle`);
+        const nowIWouldLikeSomeCirclesPlease = circles.attr(`cx`, 200).attr(`cy`, function place(d) {return d[1];})
+                                                      .attr(`r`, function radius(d) {return d[0];})
+                                                      .style(`fill`, function peaceAndTrans(d) {return `rgb(${d[0]*3},44,55)`;})
+                                                      .attr(`id`, function assignedIdAtFfion(d,i) {return `circleNumba${i}`});
+        const june = document.getElementById(`circleNumba0`)
+
+        // i just made some bullshiiiiiiiit
+        function nobodyCanKnow() {
+          june.setAttribute(`style`, `fill: none`);
+        };
+
+        function theyreGonnaKnow() {
+          june.setAttribute(`style`, `fill: rgb(${arr[0][0]*3},44,55)`);
+        };
+
+        const vriska = document.getElementById(`circleNumba${arr.length-1}`)
+        vriska.addEventListener(`mouseenter`, nobodyCanKnow);
+        vriska.addEventListener(`mouseleave`, theyreGonnaKnow);
+
     </script>
 </body>
 </html>
